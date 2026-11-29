@@ -236,4 +236,10 @@ AR_EXTRA = {
 	"Could not create the customer": "تعذر إنشاء العميل",
 	"Traffic Fine Deduction": "خصم مخالفة مرورية",
 	"Driver Screen": "شاشة السائق",
+	"Fleet Map": "خريطة الأسطول", "Fleet Supervisor": "مشرف أسطول", "Vehicle": "المركبة", "Refresh": "تحديث", "km/h": "كم/س",
+	"Just now": "الآن", "No position yet": "لا يوجد موقع بعد", "No vehicles to show.": "لا توجد مركبات للعرض.",
+	"{0} d ago": "منذ {0} يوم", "{0} h ago": "منذ {0} ساعة", "{0} min ago": "منذ {0} دقيقة",
+	"This vehicle is not one of your drivers' vehicles": "هذه المركبة ليست من مركبات سائقيك",
+	"A driver cannot supervise himself": "السائق لا يشرف على نفسه",
+	"Give {0} the Fleet Supervisor role, or he will not see his drivers.": "أعطِ {0} دور مشرف أسطول، وإلا لن يرى سائقيه.",
 }

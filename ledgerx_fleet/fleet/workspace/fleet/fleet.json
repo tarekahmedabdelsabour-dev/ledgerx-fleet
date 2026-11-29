@@ -9,8 +9,8 @@
    "label": "Documents by Status"
   }
  ],
- "content": "[{\"id\": \"685c18ccd8\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Fleet</b></span>\", \"col\": 12}}, {\"id\": \"3e3fce2aac\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Vehicles by Status\", \"col\": 6}}, {\"id\": \"fb352851f4\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Documents by Status\", \"col\": 6}}, {\"id\": \"7cc36fdd1d\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active Vehicles\", \"col\": 3}}, {\"id\": \"7de68ae125\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Vehicles In Maintenance\", \"col\": 3}}, {\"id\": \"e405e0b0a2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Expired Documents\", \"col\": 3}}, {\"id\": \"529ba04c76\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Documents Expiring Soon\", \"col\": 3}}, {\"id\": \"d878dee88c\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vehicle\", \"col\": 3}}, {\"id\": \"dc4e30495d\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Driver\", \"col\": 3}}, {\"id\": \"e32bb8e8f6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fleet Assignment\", \"col\": 3}}, {\"id\": \"9dfea4a003\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fleet Document\", \"col\": 3}}, {\"id\": \"74c2f8a338\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fleet Document Type\", \"col\": 3}}, {\"id\": \"ec09809e36\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vehicle Type\", \"col\": 3}}, {\"id\": \"7722ad71b5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vehicle Tire\", \"col\": 3}}, {\"id\": \"9894b5e66b\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Document Expiry\", \"col\": 3}}]",
- "creation": "2026-11-11 10:43:29.135145",
+ "content": "[{\"id\": \"abbf8c9ab6\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Fleet</b></span>\", \"col\": 12}}, {\"id\": \"7676ba0c41\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Vehicles by Status\", \"col\": 6}}, {\"id\": \"801328fb7d\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Documents by Status\", \"col\": 6}}, {\"id\": \"ee4530362e\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active Vehicles\", \"col\": 3}}, {\"id\": \"2653bcc6ec\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Vehicles In Maintenance\", \"col\": 3}}, {\"id\": \"18a0d46137\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Expired Documents\", \"col\": 3}}, {\"id\": \"f17b5d65cb\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Documents Expiring Soon\", \"col\": 3}}, {\"id\": \"7e0db54f1a\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vehicle\", \"col\": 3}}, {\"id\": \"4dcd17c22b\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Driver\", \"col\": 3}}, {\"id\": \"037a51b68f\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fleet Assignment\", \"col\": 3}}, {\"id\": \"0757fba2fe\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fleet Document\", \"col\": 3}}, {\"id\": \"a984878ef4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fleet Document Type\", \"col\": 3}}, {\"id\": \"f70b7d211d\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vehicle Type\", \"col\": 3}}, {\"id\": \"0eb0c7b589\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vehicle Tire\", \"col\": 3}}, {\"id\": \"c40baea35b\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Document Expiry\", \"col\": 3}}]",
+ "creation": "2026-11-29 22:44:44.896920",
  "custom_blocks": [],
  "docstatus": 0,
  "doctype": "Workspace",
@@ -21,7 +21,7 @@
  "is_hidden": 0,
  "label": "Fleet",
  "links": [],
- "modified": "2026-11-11 10:43:29.135145",
+ "modified": "2026-11-29 22:44:44.896920",
  "modified_by": "Administrator",
  "module": "Fleet",
  "name": "Fleet",

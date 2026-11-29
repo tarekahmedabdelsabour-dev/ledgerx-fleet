@@ -118,6 +118,11 @@ def build_perms(kind):
 	return out
 
 
+# DocTypes a Fleet Supervisor can read. Rows are limited to his drivers and their vehicles (ledgerx_fleet/utils/scope.py).
+SUPERVISOR_READS = {"Driver Custody Entry", "Driver Expense", "Driver Odometer Log", "Fleet Assignment", "Fleet Document", "Fleet Incident", "Fleet Trip",
+	"Fuel Log", "Traffic Fine", "Fleet Work Order", "Service Schedule", "Fleet GPS Position", "Vehicle Tire", "GPS Device", "Vehicle Type", "Fleet Document Type"}
+
+
 def build_doctype(d):
 	fields = build_fields(d["fields"])
 	doc = {
@@ -133,7 +138,7 @@ def build_doctype(d):
 		"module": MODULE,
 		"name": d["name"],
 		"owner": "Administrator",
-		"permissions": build_perms(d.get("perms", "master")) if not d.get("istable") else [],
+		"permissions": (build_perms(d.get("perms", "master")) + ([{"print": 1, "read": 1, "report": 1, "role": "Fleet Supervisor"}] if d["name"] in SUPERVISOR_READS else [])) if not d.get("istable") else [],
 		"sort_field": "creation",
 		"sort_order": "DESC",
 		"states": [],

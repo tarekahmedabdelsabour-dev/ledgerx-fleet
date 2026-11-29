@@ -1,7 +1,7 @@
 {
  "charts": [],
- "content": "[{\"id\": \"6053d6021b\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Fleet Tracking</b></span>\", \"col\": 12}}, {\"id\": \"7f2e39f8dc\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active GPS Devices\", \"col\": 3}}, {\"id\": \"d285a757dc\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"GPS Device\", \"col\": 3}}, {\"id\": \"66cb5afc99\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fleet GPS Position\", \"col\": 3}}]",
- "creation": "2026-11-11 10:43:29.135145",
+ "content": "[{\"id\": \"9a60ec344e\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Fleet Tracking</b></span>\", \"col\": 12}}, {\"id\": \"ad65ae487e\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active GPS Devices\", \"col\": 3}}, {\"id\": \"eb557ac8fd\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fleet Map\", \"col\": 3}}, {\"id\": \"43f72177d0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"GPS Device\", \"col\": 3}}, {\"id\": \"8cc9f1fecf\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fleet GPS Position\", \"col\": 3}}]",
+ "creation": "2026-11-29 22:44:44.896920",
  "custom_blocks": [],
  "docstatus": 0,
  "doctype": "Workspace",
@@ -12,7 +12,7 @@
  "is_hidden": 0,
  "label": "Fleet Tracking",
  "links": [],
- "modified": "2026-11-11 10:43:29.135145",
+ "modified": "2026-11-29 22:44:44.896920",
  "modified_by": "Administrator",
  "module": "Fleet Tracking",
  "name": "Fleet Tracking",
@@ -29,6 +29,11 @@
  "roles": [],
  "sequence_id": 23.0,
  "shortcuts": [
+  {
+   "label": "Fleet Map",
+   "type": "URL",
+   "url": "/desk/fleet-map"
+  },
   {
    "doc_view": "List",
    "label": "GPS Device",

@@ -3,7 +3,7 @@ from frappe.custom.doctype.custom_field.custom_field import create_custom_fields
 
 MODULE = "Fleet Management"
 
-ROLES = ("Fleet Manager", "Fleet Operator")
+ROLES = ("Fleet Manager", "Fleet Operator", "Fleet Supervisor")
 
 VEHICLE_FIELDS = [
 	dict(fieldname="fleet_section", fieldtype="Section Break", label="Fleet Management", insert_after="doors", collapsible=0),
@@ -48,6 +48,9 @@ DRIVER_FIELDS = [
 	dict(fieldname="fleet_col_1", fieldtype="Column Break", insert_after="current_vehicle"),
 	dict(fieldname="fleet_cost_center", fieldtype="Link", options="Cost Center", label="Fleet Cost Center",
 		insert_after="fleet_col_1"),
+	dict(fieldname="fleet_supervisor", fieldtype="Link", options="User", label="Fleet Supervisor",
+		insert_after="fleet_cost_center", in_standard_filter=1,
+		description="The supervisor sees only his own drivers, their vehicles, trips, expenses and the live map. Give him the Fleet Supervisor role."),
 ]
 
 DEFAULT_DOCUMENT_TYPES = [
@@ -73,13 +76,14 @@ def check_app_permission():
 	if frappe.session.user == "Administrator":
 		return True
 	roles = set(frappe.get_roles())
-	return bool(roles & {"Fleet Manager", "Fleet Operator", "System Manager"})
+	return bool(roles & {"Fleet Manager", "Fleet Operator", "System Manager", "Fleet Supervisor"})
 
 
 def after_install():
 	_run(ensure_modules)
 	_run(ensure_roles)
 	_run(ensure_custom_fields)
+	_run(ensure_supervisor_permissions)
 	_run(seed_defaults)
 	_run(ensure_fine_component)
 	_run(ensure_incentive_component)
@@ -91,6 +95,7 @@ def after_migrate():
 	_run(ensure_modules)
 	_run(ensure_roles)
 	_run(ensure_custom_fields)
+	_run(ensure_supervisor_permissions)
 	_run(ensure_fine_component)
 	_run(ensure_incentive_component)
 	_run(ensure_crm_link)
@@ -127,6 +132,15 @@ def ensure_roles():
 
 def ensure_custom_fields():
 	create_custom_fields({"Vehicle": VEHICLE_FIELDS, "Driver": DRIVER_FIELDS}, update=True)
+
+
+def ensure_supervisor_permissions():
+	"""The Fleet Supervisor reads Driver and Vehicle (rows are limited to his drivers by ledgerx_fleet.utils.scope)."""
+	from frappe.permissions import add_permission
+
+	for dt in ("Driver", "Vehicle"):
+		if not frappe.db.exists("Custom DocPerm", {"parent": dt, "role": "Fleet Supervisor", "permlevel": 0}):
+			add_permission(dt, "Fleet Supervisor", 0)
 
 
 def ensure_crm_link():

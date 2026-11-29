@@ -31,6 +31,7 @@ override_doctype_dashboards = {"Vehicle": "ledgerx_fleet.overrides.vehicle.get_d
 
 doc_events = {
 	"Vehicle": {"on_update": "ledgerx_fleet.overrides.vehicle.on_update"},
+	"Driver": {"validate": "ledgerx_fleet.overrides.driver.validate"},
 }
 
 after_install = "ledgerx_fleet.install.after_install"
@@ -47,3 +48,9 @@ scheduler_events = {
 		"ledgerx_fleet.tasks.daily_long",
 	],
 }
+
+# Fleet Supervisor: rows limited to his own drivers and their vehicles
+_SCOPED = ("Driver", "Vehicle", "Driver Custody Entry", "Driver Expense", "Driver Odometer Log", "Fleet Assignment", "Fleet Document", "Fleet Incident",
+	"Fleet Trip", "Fuel Log", "Traffic Fine", "Fleet Work Order", "Service Schedule", "Fleet GPS Position", "Vehicle Tire", "GPS Device")
+permission_query_conditions = {dt: "ledgerx_fleet.utils.scope.cond_" + dt.lower().replace(" ", "_") for dt in _SCOPED}
+has_permission = {dt: "ledgerx_fleet.utils.scope.has_permission" for dt in _SCOPED}

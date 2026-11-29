@@ -213,3 +213,30 @@ def custody_summary(entries, expenses):
 		"custody_balance": round(adv - ret - spent, 2),
 		"owed_to_driver": round(personal - reimb, 2),
 	}
+
+
+def freshness(minutes_ago):
+	"""Colour class of a last-seen position: live (< 10 min), recent (< 60), stale."""
+	if minutes_ago is None:
+		return "none"
+	return "live" if minutes_ago < 10 else ("recent" if minutes_ago < 60 else "stale")
+
+
+def thin(points, limit):
+	"""Keep at most `limit` points of a track, always keeping the first and the last."""
+	n = len(points)
+	if limit < 2 or n <= limit:
+		return list(points)
+	step = (n - 1) / (limit - 1)
+	return [points[round(i * step)] for i in range(limit)]
+
+
+def valid_coords(lat, lng):
+	"""A usable GPS point: numbers in range and not the (0, 0) a failed fix reports."""
+	try:
+		lat, lng = float(lat), float(lng)
+	except (TypeError, ValueError):
+		return False
+	if lat != lat or lng != lng or abs(lat) > 90 or abs(lng) > 180:
+		return False
+	return not (lat == 0 and lng == 0)

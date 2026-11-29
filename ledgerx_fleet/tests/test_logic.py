@@ -144,3 +144,14 @@ class TestCustody(unittest.TestCase):
 		for m in re.findall(r'<option value="([A-Za-z ]+)"', html):
 			self.assertTrue(any(m in o for dt, k in [("Driver Expense", "category"), ("Driver Expense", "paid_from"),
 				("Fleet Incident", "incident_type"), ("Fleet Incident", "severity")] for o in [opts(dt, k)]), m)
+
+
+class TestMapLogic(unittest.TestCase):
+	def test_freshness_thin_coords(self):
+		self.assertEqual([L.freshness(3), L.freshness(30), L.freshness(500), L.freshness(None)], ["live", "recent", "stale", "none"])
+		t = L.thin(list(range(100)), 10)
+		self.assertEqual((len(t), t[0], t[-1]), (10, 0, 99))
+		self.assertEqual(L.thin([1, 2, 3], 10), [1, 2, 3])
+		self.assertTrue(L.valid_coords(30.04, 31.23))
+		self.assertFalse(L.valid_coords(0, 0))
+		self.assertFalse(L.valid_coords("x", 1))

@@ -1,6 +1,6 @@
 {
  "actions": [],
- "creation": "2026-11-11 10:43:29.083563",
+ "creation": "2026-11-29 22:44:44.843659",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -189,7 +189,7 @@
   }
  ],
  "links": [],
- "modified": "2026-11-11 10:43:29.083563",
+ "modified": "2026-11-29 22:44:44.843659",
  "modified_by": "Administrator",
  "module": "Fleet Management",
  "name": "Driver Expense",
@@ -230,6 +230,12 @@
    "read": 1,
    "report": 1,
    "role": "Accounts User"
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fleet Supervisor"
   }
  ],
  "sort_field": "creation",

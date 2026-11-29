@@ -42,6 +42,7 @@ MODULES = [
 	], [("Customer", "Customer", "users"), ("Sales Invoice", "Sales Invoice", "receipt"),
 		("Additional Salary", "Additional Salary", "wallet")]),
 	("Fleet Tracking", "map-pin", "pin-soft", [
+		("Fleet Map", "/desk/fleet-map", "URL", "map"),
 		("GPS Device", "GPS Device", "DocType", "satellite-dish"),
 		("Fleet GPS Position", "Fleet GPS Position", "DocType", "map-pinned"),
 	], []),

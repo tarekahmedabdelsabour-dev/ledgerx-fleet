@@ -1,5 +1,6 @@
 'To' must be after 'From',يجب أن يكون وقت 'إلى' بعد وقت 'من'
 A cancelled work order cannot be submitted,لا يمكن اعتماد أمر شغل ملغي
+A driver cannot supervise himself,السائق لا يشرف على نفسه
 A new token replaces the old one. Devices using the old token will stop working.,المفتاح الجديد يستبدل القديم، والأجهزة التي تستخدم المفتاح القديم ستتوقف عن العمل.
 A photo is required,الصورة مطلوبة
 Account,الحساب
@@ -207,10 +208,12 @@ Fleet GPS Position,موقع GPS
 Fleet Incident,حادث
 Fleet Maintenance,صيانة الأسطول
 Fleet Management,إدارة الأسطول
+Fleet Map,خريطة الأسطول
 Fleet Operations,تشغيل الأسطول
 Fleet Reports,تقارير الأسطول
 Fleet Settings,إعدادات الأسطول
 Fleet Status,حالة الأسطول
+Fleet Supervisor,مشرف أسطول
 Fleet Tracking,تتبع الأسطول
 Fleet Trip,رحلة
 Fleet Work Order,أمر شغل صيانة
@@ -234,6 +237,7 @@ GPS API Token,مفتاح واجهة GPS
 GPS Device,جهاز تتبع
 General,عام
 Generate GPS Token,إنشاء مفتاح GPS
+"Give {0} the Fleet Supervisor role, or he will not see his drivers.",أعطِ {0} دور مشرف أسطول، وإلا لن يرى سائقيه.
 Grand Total,الإجمالي
 Hand Over,تسليم
 Heading,الاتجاه
@@ -275,6 +279,7 @@ Item Name,اسم الصنف
 Item for Rental Invoices,صنف فواتير التأجير
 Item for Trip Invoices,صنف فواتير الرحلات
 Journal Entry,قيد يومية
+Just now,الآن
 Keep GPS Positions (days),مدة الاحتفاظ بمواقع GPS (أيام)
 Km Included per Day,كم مشمول يومياً
 LPG,غاز مسال
@@ -317,8 +322,10 @@ Net Loss,صافي الخسارة
 Next Due,الاستحقاق القادم
 Next Due Date,تاريخ الاستحقاق القادم
 Next Due Odometer,عداد الاستحقاق القادم
+No position yet,لا يوجد موقع بعد
 No positions in the request,لا توجد مواقع في الطلب
 No vehicle is assigned to you today,لا توجد سيارة مسندة إليك اليوم
+No vehicles to show.,لا توجد مركبات للعرض.
 Not Filed,لم تُقدَّم
 Not allowed while the contract is {0},غير مسموح والعقد في حالة {0}
 Notes,ملاحظات
@@ -399,6 +406,7 @@ Receipt,الإيصال
 Receipt Photo,صورة الإيصال
 Record the start of day first,سجّل بداية اليوم أولًا
 Reference,المرجع
+Refresh,تحديث
 Reimbursement,رد مصروفات
 Reject this expense first so its journal entry is cancelled,ارفض هذا المصروف أولًا ليُلغى قيده المحاسبي
 Rejected,مرفوض
@@ -501,6 +509,7 @@ The driver must be linked to an Employee to deduct from salary,يجب ربط ا�
 Theft,سرقة
 Third Party,طرف ثالث
 This trip has no billable revenue,هذه الرحلة لا تحتوي على إيراد قابل للفوترة
+This vehicle is not one of your drivers' vehicles,هذه المركبة ليست من مركبات سائقيك
 Tire,إطار
 Tire Serial No,الرقم التسلسلي للإطار
 Tire Type,نوع الإطار
@@ -570,21 +579,13 @@ Work Type,نوع الشغل
 Work order {0} - {1},أمر شغل {0} - {1}
 Workshop,الورشة
 Your user is not linked to an active driver. Ask the fleet manager.,حسابك غير مرتبط بسائق نشط. اطلب من مدير الأسطول.
+km/h,كم/س
 {0} already has a schedule for {1}: {2},{0} لديه جدول لـ {1} بالفعل: {2}
 {0} cannot be negative,{0} لا يمكن أن يكون سالباً
+{0} d ago,منذ {0} يوم
+{0} h ago,منذ {0} ساعة
 {0} is already recorded for this driver on {1},{0} مسجلة بالفعل لهذا السائق بتاريخ {1}
 {0} is not available:,{0} غير متاحة:
+{0} min ago,منذ {0} دقيقة
 {0} schedules created,تم إنشاء {0} جدول صيانة
 {0} {1} is already assigned in {2},{0} {1} مُسلَّم بالفعل في {2}
-"Salesman Screen","شاشة المندوب"
-"Driver Screen","شاشة السائق"
-HR Incentives,حوافز الموارد البشرية
-Salary Component for Driver Incentive,مكوّن الراتب لحافز السائق
-Incentive per Kilometre,الحافز لكل كيلومتر
-Paid to drivers for the kilometres recorded at end of day. Leave 0 for no incentive.,يُدفع للسائقين عن الكيلومترات المسجلة في نهاية اليوم. اتركه 0 لعدم وجود حافز.
-Create Driver Incentives,إنشاء حوافز السائقين
-Driver Incentives,حوافز السائقين
-HR,الموارد البشرية
-Set the incentive per kilometre and its salary component in Fleet Settings first,حدد الحافز لكل كيلومتر ومكوّن الراتب في إعدادات الأسطول أولاً
-"{0} draft Additional Salary created for HR review","تم إنشاء {0} راتب إضافي مسودة لمراجعة الموارد البشرية"
-You cannot approve or reject an expense you entered yourself,لا يمكنك اعتماد أو رفض مصروف أدخلته بنفسك
