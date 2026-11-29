@@ -123,7 +123,7 @@ body{background:var(--bg,#f4f6f8)}
  var AR_TYPE={Advance:"عهدة مستلمة",Return:"رد عهدة",Reimbursement:"رد مصروفات"};
  var AR_CAT={Fuel:"بنزين / سولار",Maintenance:"صيانة",Tires:"إطارات",Toll:"رسوم طريق",Parking:"انتظار",Wash:"غسيل",Other:"أخرى"};
  var AR_ST={Pending:"قيد المراجعة",Approved:"معتمد",Rejected:"مرفوض"};
- function money(n){return (Number(n)||0).toLocaleString("ar-EG",{maximumFractionDigits:2})+" "+(ME?ME.currency:"")}
+ function money(n){return (Number(n)||0).toLocaleString("ar-EG-u-nu-latn",{maximumFractionDigits:2})+" "+(ME?ME.currency:"")}
  function esc(s){var d=document.createElement("div");d.textContent=s==null?"":s;return d.innerHTML}
  function api(method,args){
   var fd=new FormData();for(var k in (args||{})){if(args[k]!==null&&args[k]!==undefined)fd.append(k,args[k])}
