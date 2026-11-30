@@ -83,6 +83,7 @@ Costs,التكاليف
 Could not create the customer,تعذر إنشاء العميل
 Could not create the document,تعذر إنشاء المستند
 Create,إنشاء
+Create Driver Incentives,إنشاء حوافز السائقين
 Create Fleet Trip,إنشاء رحلة نقل
 Create Rental Contract,إنشاء عقد تأجير
 Create Work Order,إنشاء أمر شغل
@@ -141,6 +142,7 @@ Driver Custody,عهدة السائقين
 Driver Custody Account,حساب عهدة السائقين
 Driver Custody Entry,حركة عهدة سائق
 Driver Expense,مصروف سائق
+Driver Incentives,حوافز السائقين
 Driver Name,اسم السائق
 Driver Odometer Log,قراءة عداد السائق
 Driver Permit,تصريح السائق
@@ -239,6 +241,8 @@ General,عام
 Generate GPS Token,إنشاء مفتاح GPS
 "Give {0} the Fleet Supervisor role, or he will not see his drivers.",أعطِ {0} دور مشرف أسطول، وإلا لن يرى سائقيه.
 Grand Total,الإجمالي
+HR,الموارد البشرية
+HR Incentives,حوافز الموارد البشرية
 Hand Over,تسليم
 Heading,الاتجاه
 Heavy Equipment,معدات ثقيلة
@@ -254,6 +258,7 @@ In Progress,قيد التنفيذ
 In Stock,بالمخزن
 In Transit,في الطريق
 Inactive,غير نشط
+Incentive per Kilometre,الحافز عن كل كيلومتر
 Incident,حادث
 Injuries,إصابات
 Injury,إصابة
@@ -450,9 +455,11 @@ Row {0}: duplicate task {1},الصف {0}: المهمة {1} مكررة
 Row {0}: set an interval in km or days for {1},الصف {0}: حدد فترة بالكيلومتر أو الأيام للمهمة {1}
 Row {0}: {1} is listed twice,الصف {0}: {1} مكرر
 SIM Number,رقم الشريحة
+Salary Component for Driver Incentive,بند الراتب لحافز السائق
 Salary Component for Fine Deductions,بند الراتب لخصم المخالفات
 Salary deduction applies only when the driver is responsible,خصم الراتب ينطبق فقط عندما يكون السائق هو المسؤول
 Sales Invoice,فاتورة مبيعات
+Salesman Screen,شاشة المندوب
 Sedan,سيدان
 Service Alert Before (days),تنبيه الصيانة قبل (أيام)
 Service Alert Before (km),تنبيه الصيانة قبل (كم)
@@ -467,6 +474,7 @@ Set an interval in km or days,حدد فترة بالكيلومتر أو الأي
 Set the credit account to post journal entries automatically.,حدد حساب الدائن لترحيل القيود تلقائياً.
 "Set the custody, cash and credit accounts in Fleet Settings, or switch off automatic posting.",حدّد حسابات العهدة والنقدية والدائن في إعدادات الأسطول، أو أوقف الترحيل التلقائي.
 "Set the expense accounts and the credit account in Fleet Settings, or switch off automatic posting.",حدد حسابات المصروفات وحساب الدائن في إعدادات الأسطول، أو أوقف الترحيل التلقائي.
+Set the incentive per kilometre and its salary component in Fleet Settings first,حدد الحافز عن كل كيلومتر وبند راتبه في إعدادات الأسطول أولاً
 Set when this log came from an approved driver expense; that expense posts the accounting entry.,يُحدد عندما يأتي السجل من مصروف سائق معتمد؛ ذلك المصروف هو الذي يسجل القيد المحاسبي.
 Setup,الإعداد
 Severe,جسيم
@@ -578,11 +586,13 @@ Work Orders by Status,أوامر الشغل حسب الحالة
 Work Type,نوع الشغل
 Work order {0} - {1},أمر شغل {0} - {1}
 Workshop,الورشة
+You cannot approve or reject an expense you entered yourself,لا يمكنك اعتماد أو رفض مصروف أدخلته بنفسك
 Your user is not linked to an active driver. Ask the fleet manager.,حسابك غير مرتبط بسائق نشط. اطلب من مدير الأسطول.
 km/h,كم/س
 {0} already has a schedule for {1}: {2},{0} لديه جدول لـ {1} بالفعل: {2}
 {0} cannot be negative,{0} لا يمكن أن يكون سالباً
 {0} d ago,منذ {0} يوم
+{0} draft Additional Salary created for HR review,تم إنشاء {0} راتب إضافي (مسودة) لمراجعة الموارد البشرية
 {0} h ago,منذ {0} ساعة
 {0} is already recorded for this driver on {1},{0} مسجلة بالفعل لهذا السائق بتاريخ {1}
 {0} is not available:,{0} غير متاحة:

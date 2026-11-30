@@ -75,6 +75,11 @@ DOCTYPES.append(dict(
 		C(),
 		F("gps_api_token", "Password", "GPS API Token",
 			description="Devices or your tracking platform send this token to /api/method/ledgerx_fleet.api.gps.ingest"),
+		S("HR Incentives"),
+		F("driver_incentive_component", "Link", "Salary Component for Driver Incentive", options="Salary Component"),
+		C(),
+		F("incentive_per_km", "Currency", "Incentive per Kilometre",
+			description="Paid to drivers for the kilometres recorded at end of day. Leave 0 for no incentive."),
 	],
 ))
 
