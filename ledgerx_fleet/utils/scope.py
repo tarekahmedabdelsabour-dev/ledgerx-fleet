@@ -66,15 +66,16 @@ def query_conditions(user=None, doctype=None):
 
 
 def has_permission(doc, ptype=None, user=None, **kwargs):
-	"""Deny a supervisor a row that is not his drivers' or their vehicles'. Never grants anything."""
+	"""Deny a supervisor a row that is not his drivers' or their vehicles'. Never grants anything.
+	Frappe 16 treats None as a denial: True means "no objection", the role permissions still decide."""
 	user = user or frappe.session.user
 	if not is_limited_supervisor(user):
-		return None
+		return True
 	dcol, vcol = SCOPED.get(doc.doctype, (None, None))
 	d = doc.name if dcol == "name" else (doc.get(dcol) if dcol else None)
 	v = doc.name if vcol == "name" else (doc.get(vcol) if vcol else None)
 	if (d and d in drivers_of(user)) or (v and v in vehicles_of(user)):
-		return None
+		return True
 	return False
 
 
