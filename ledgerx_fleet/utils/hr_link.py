@@ -94,6 +94,10 @@ def create_incentives(from_date, to_date):
 				"amount": amount, "payroll_date": to_date, "company": company, "overwrite_salary_structure_amount": 1,
 				"ref_doctype": "Driver", "ref_docname": d.name}).insert(ignore_permissions=True)
 			made.append(doc.name)
+		except frappe.ValidationError as e:
+			# a business reason (for example the employee has no Salary Structure Assignment): one short line, not a traceback
+			frappe.db.rollback(save_point="lx_incentive")
+			frappe.log_error(title=f"Driver incentive skipped for {d.name}", message=frappe.utils.strip_html(str(e)))
 		except Exception:
 			frappe.db.rollback(save_point="lx_incentive")
 			frappe.log_error(title=f"Driver incentive failed for {d.name}")
