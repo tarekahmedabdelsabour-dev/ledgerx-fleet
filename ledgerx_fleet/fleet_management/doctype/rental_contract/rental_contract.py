@@ -118,6 +118,9 @@ def return_vehicles(name, actual_return, in_odometers, damage_charges=0, discoun
 def make_sales_invoice(name):
 	doc = _contract(name, ("Returned",))
 	frappe.has_permission("Sales Invoice", "create", throw=True)
+	_row = frappe.db.get_value("Rental Contract", doc.name, ['sales_invoice'], as_dict=True, for_update=True)  # row lock: a double click waits, then sees the result
+	for _k, _v in (_row or {}).items():
+		doc.set(_k, _v)
 	if doc.sales_invoice:
 		frappe.throw(_("Already invoiced: {0}").format(doc.sales_invoice))
 	item = fleet.get_settings().rental_item

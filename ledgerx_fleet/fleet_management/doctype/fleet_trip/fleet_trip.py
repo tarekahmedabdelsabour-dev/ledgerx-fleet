@@ -105,6 +105,9 @@ def make_sales_invoice(name):
 	doc = frappe.get_doc("Fleet Trip", name)
 	doc.check_permission("read")
 	frappe.has_permission("Sales Invoice", "create", throw=True)
+	_row = frappe.db.get_value("Fleet Trip", doc.name, ['sales_invoice'], as_dict=True, for_update=True)  # row lock: a double click waits, then sees the result
+	for _k, _v in (_row or {}).items():
+		doc.set(_k, _v)
 	if doc.docstatus != 1:
 		frappe.throw(_("Submit the trip first"))
 	if doc.trip_type != "Customer Haulage" or not doc.billable or flt(doc.revenue) <= 0:
