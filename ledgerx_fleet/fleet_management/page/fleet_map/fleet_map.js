@@ -67,6 +67,11 @@ frappe.pages["fleet-map"].on_page_load = function (wrapper) {
 	}
 
 	function start() {
+		if (!(window.L && typeof window.L.map === "function")) {
+			$(wrapper).find(".fm-map").html('<div class="text-muted" style="padding:24px">' + __("The map could not be loaded (it needs internet access to cdnjs.cloudflare.com and tile.openstreetmap.org). The list on the side still works.") + "</div>");
+			refresh();
+			return;
+		}
 		map = L.map($(wrapper).find(".fm-map")[0]).setView([30.04, 31.23], 6);
 		L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "&copy; OpenStreetMap" }).addTo(map);
 		layer = L.layerGroup().addTo(map);
