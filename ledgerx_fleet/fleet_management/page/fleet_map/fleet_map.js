@@ -1,6 +1,6 @@
 frappe.pages["fleet-map"].on_page_load = function (wrapper) {
 	const page = frappe.ui.make_app_page({ parent: wrapper, title: __("Fleet Map"), single_column: true });
-	const LEAFLET = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/";
+	const LEAFLET = "/assets/ledgerx_fleet/vendor/leaflet/";
 	const COLORS = { live: "#1a7f4b", recent: "#c98a00", stale: "#7b8794", none: "#7b8794" };
 	let map, layer, data = null, picked = null, timer = null;
 
@@ -68,7 +68,7 @@ frappe.pages["fleet-map"].on_page_load = function (wrapper) {
 
 	function start() {
 		if (!(window.L && typeof window.L.map === "function")) {
-			$(wrapper).find(".fm-map").html('<div class="text-muted" style="padding:24px">' + __("The map could not be loaded (it needs internet access to cdnjs.cloudflare.com and tile.openstreetmap.org). The list on the side still works.") + "</div>");
+			$(wrapper).find(".fm-map").html('<div class="text-muted" style="padding:24px">' + __("The map could not be loaded (the street tiles need internet access to tile.openstreetmap.org). The list on the side still works.") + "</div>");
 			refresh();
 			return;
 		}

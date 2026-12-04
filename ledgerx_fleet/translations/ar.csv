@@ -599,3 +599,4 @@ km/h,كم/س
 {0} min ago,منذ {0} دقيقة
 {0} schedules created,تم إنشاء {0} جدول صيانة
 {0} {1} is already assigned in {2},{0} {1} مُسلَّم بالفعل في {2}
+The map could not be loaded (the street tiles need internet access to tile.openstreetmap.org). The list on the side still works.,تعذّر تحميل الخريطة (صور الشوارع تحتاج اتصالًا بالإنترنت بالموقع tile.openstreetmap.org). القائمة على الجانب تعمل كالمعتاد.
