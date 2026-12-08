@@ -600,3 +600,17 @@ km/h,كم/س
 {0} schedules created,تم إنشاء {0} جدول صيانة
 {0} {1} is already assigned in {2},{0} {1} مُسلَّم بالفعل في {2}
 The map could not be loaded (the street tiles need internet access to tile.openstreetmap.org). The list on the side still works.,تعذّر تحميل الخريطة (صور الشوارع تحتاج اتصالًا بالإنترنت بالموقع tile.openstreetmap.org). القائمة على الجانب تعمل كالمعتاد.
+0 = unlimited,0 = بلا حد
+0 = use the default in Fleet Settings.,0 = استخدم الافتراضي من إعدادات الأسطول.
+An expired mandatory document blocks trips and rentals (see Fleet Settings).,المستند الإلزامي المنتهي يمنع الرحلات والتأجير (راجع إعدادات الأسطول).
+Comma separated. Users with the Fleet Manager role are always notified.,مفصولة بفواصل. المستخدمون بدور مدير الأسطول يصلهم الإشعار دائماً.
+Consumption is calculated between two full-tank fills.,يُحسب الاستهلاك بين تعبئتين كاملتين للخزان.
+Devices or your tracking platform send this token to /api/method/ledgerx_fleet.api.gps.ingest,أجهزة التتبع أو منصتك ترسل هذا الرمز إلى /api/method/ledgerx_fleet.api.gps.ingest
+Empty = still assigned.,فارغ = ما زال مُسنداً.
+"Fuel, workshop costs and company-paid fines create a Journal Entry on submit.",الوقود وتكاليف الورشة والغرامات التي تدفعها الشركة تُنشئ قيد يومية عند الاعتماد.
+GPS positions above this are flagged as Speeding. 0 = off.,مواقع GPS التي تتجاوز هذا تُسجَّل كتجاوز للسرعة. 0 = متوقف.
+Paid to drivers for the kilometres recorded at end of day. Leave 0 for no incentive.,يُدفع للسائقين عن الكيلومترات المسجلة في نهاية اليوم. اتركه 0 لعدم صرف حافز.
+"The identifier your tracker or platform sends (IMEI, unique ID...).",المعرّف الذي يرسله جهاز التتبع أو المنصة (IMEI أو رقم فريد...).
+Trips and rentals cannot use a vehicle or driver that has an expired mandatory document.,لا يمكن استخدام مركبة أو سائق لديه مستند إلزامي منتهٍ في الرحلات والتأجير.
+"Use a non-party account (e.g. Accrued Expenses, Cash). Debit accounts are below.",استخدم حساباً ليس لطرف (مثل المصروفات المستحقة أو النقدية). حسابات المدين أدناه.
+Used to suggest the expiry date from the issue date.,يُستخدم لاقتراح تاريخ الانتهاء من تاريخ الإصدار.
