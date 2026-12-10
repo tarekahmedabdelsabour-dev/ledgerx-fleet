@@ -21,7 +21,7 @@ Requires: `erpnext`, `hrms` (version-16).
 
 ```bash
 cd ~/frappe-bench-v16
-bench get-app https://github.com/<your-user>/ledgerx-fleet
+bench get-app https://github.com/<your-user>/ledgerx-fleet   # the folder under apps/ must be named ledgerx_fleet
 bench --site mysite.localhost install-app ledgerx_fleet
 bench --site mysite.localhost migrate
 bench --site mysite.localhost clear-cache
